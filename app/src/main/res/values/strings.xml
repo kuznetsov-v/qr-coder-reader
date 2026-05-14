@@ -1,3 +1,8 @@
 <resources>
-    <string name="app_name">QRTextEditor</string>
+    <string name="app_name">QR Text Editor</string>
+    <string name="hint_text">Введите или отсканируйте текст…</string>
+    <string name="btn_scan">Сканировать QR</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_share">Поделиться</string>
+    <string name="file_saved">Файл сохранён</string>
 </resources>
